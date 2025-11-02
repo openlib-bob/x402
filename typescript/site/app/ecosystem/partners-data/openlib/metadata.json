@@ -1,0 +1,7 @@
+{
+  "name": "OpenLibx402",
+  "description": "An open-source library for AI-native x402 integrations in the Solana & Base (Coming soon) ecosystem. Built for Python, TypeScript, Go and Rust, distributed via PyPI, npm, GitHub, Crates.io along with server implementations for Popular web frameworks from each programming lang mentioned before. Accelerate.",
+  "logoUrl": "/logos/openlib-logo.png",
+  "websiteUrl": "https://openlib.xyz",
+  "category": "Client-Side Integrations"
+}
